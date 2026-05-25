@@ -48,8 +48,11 @@ services:
       - .env
     environment:
       SPRING_PROFILES_ACTIVE: dev
-      # Sobrescreve DATABASE_URL para usar o nome do serviço Docker, não localhost
       DATABASE_URL: jdbc:postgresql://postgres:5432/accountability
+      RABBITMQ_HOST: rabbitmq
+      GOOGLE_APPLICATION_CREDENTIALS: /app/gcp/service-account.json
+    volumes:
+      - ./src/main/resources/gcp:/app/gcp:ro
     depends_on:
       postgres:
         condition: service_healthy
