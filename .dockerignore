@@ -1,7 +1,13 @@
 .git
 .gitignore
+.env
+.env.*
+.claude/
 target/
 *.md
 .mvn/
 mvnw
 mvnw.cmd
+
+# Credenciais GCP — nunca devem entrar na imagem
+src/main/resources/gcp/
