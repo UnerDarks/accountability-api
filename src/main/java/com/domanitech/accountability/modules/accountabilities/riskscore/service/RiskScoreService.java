@@ -1,4 +1,4 @@
-﻿package com.domanitech.accountability.modules.accountabilities.riskscore.service;
+package com.domanitech.accountability.modules.accountabilities.riskscore.service;
 
 import com.domanitech.accountability.modules.accountabilities.details.entity.AccountabilityReportDetailsEntity;
 import com.domanitech.accountability.modules.accountabilities.details.repository.AccountabilityReportDetailsRepository;

@@ -1,4 +1,4 @@
-﻿package com.domanitech.accountability.modules.identity.authentication.security;
+package com.domanitech.accountability.modules.identity.authentication.security;
 
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;

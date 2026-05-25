@@ -1,4 +1,4 @@
-﻿package com.domanitech.accountability.modules.identity.authentication.service;
+package com.domanitech.accountability.modules.identity.authentication.service;
 
 import com.domanitech.accountability.modules.identity.authentication.request.LoginRequest;
 import com.domanitech.accountability.modules.identity.authentication.request.RefreshTokenRequest;

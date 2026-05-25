@@ -1,4 +1,4 @@
-﻿package com.domanitech.accountability.modules.accountabilities.comment.service;
+package com.domanitech.accountability.modules.accountabilities.comment.service;
 
 import com.domanitech.accountability.modules.accountabilities.comment.entity.AccountabilityCommentEntity;
 import com.domanitech.accountability.modules.accountabilities.comment.repository.AccountabilityCommentRepository;

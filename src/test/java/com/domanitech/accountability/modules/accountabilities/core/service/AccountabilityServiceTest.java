@@ -1,4 +1,4 @@
-﻿package com.domanitech.accountability.modules.accountabilities.core.service;
+package com.domanitech.accountability.modules.accountabilities.core.service;
 
 import com.domanitech.accountability.infrastructure.storage.service.StorageService;
 import com.domanitech.accountability.modules.accountabilities.core.entity.AccountabilityEntity;

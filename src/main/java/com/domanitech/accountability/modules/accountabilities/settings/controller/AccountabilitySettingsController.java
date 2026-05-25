@@ -1,4 +1,4 @@
-﻿package com.domanitech.accountability.modules.accountabilities.settings.controller;
+package com.domanitech.accountability.modules.accountabilities.settings.controller;
 
 import com.domanitech.accountability.modules.accountabilities.settings.request.UpdateDocumentSettingsRequest;
 import com.domanitech.accountability.modules.accountabilities.settings.request.UpdateNotificationSettingsRequest;

@@ -1,4 +1,4 @@
-﻿package com.domanitech.accountability.modules.audit.service;
+package com.domanitech.accountability.modules.audit.service;
 
 import com.domanitech.accountability.modules.audit.entity.AuditLogEntity;
 import com.domanitech.accountability.modules.audit.enums.AuditAction;

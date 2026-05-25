@@ -1,4 +1,4 @@
-﻿package com.domanitech.accountability.infrastructure.worker.service;
+package com.domanitech.accountability.infrastructure.worker.service;
 
 import com.domanitech.accountability.infrastructure.worker.data.ExcelReportRow;
 import lombok.extern.slf4j.Slf4j;

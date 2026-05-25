@@ -1,4 +1,4 @@
-﻿package com.domanitech.accountability.modules.identity.user.service;
+package com.domanitech.accountability.modules.identity.user.service;
 
 import com.domanitech.accountability.modules.audit.enums.AuditAction;
 import com.domanitech.accountability.modules.audit.service.AuditService;

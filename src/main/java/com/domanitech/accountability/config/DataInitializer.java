@@ -1,4 +1,4 @@
-﻿package com.domanitech.accountability.config;
+package com.domanitech.accountability.config;
 
 import com.domanitech.accountability.modules.identity.permission.entity.PermissionEntity;
 import com.domanitech.accountability.modules.identity.permission.repository.PermissionRepository;

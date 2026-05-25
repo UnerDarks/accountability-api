@@ -1,4 +1,4 @@
-﻿package com.domanitech.accountability.modules.accountabilities.reconciliation.response;
+package com.domanitech.accountability.modules.accountabilities.reconciliation.response;
 
 import com.domanitech.accountability.modules.accountabilities.documents.file.enums.AccountabilityDocumentStatus;
 import com.domanitech.accountability.modules.accountabilities.documents.file.enums.AccountabilityDocumentType;

@@ -1,4 +1,4 @@
-﻿package com.domanitech.accountability.modules.accountabilities.reconciliation;
+package com.domanitech.accountability.modules.accountabilities.reconciliation;
 
 import com.domanitech.accountability.modules.accountabilities.details.entity.AccountabilityReportDetailsEntity;
 import com.domanitech.accountability.modules.accountabilities.details.repository.AccountabilityReportDetailsRepository;

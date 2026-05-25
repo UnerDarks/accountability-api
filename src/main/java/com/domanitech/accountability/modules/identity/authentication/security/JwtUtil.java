@@ -1,4 +1,4 @@
-﻿package com.domanitech.accountability.modules.identity.authentication.security;
+package com.domanitech.accountability.modules.identity.authentication.security;
 
 import io.jsonwebtoken.Claims;
 import io.jsonwebtoken.Jwts;

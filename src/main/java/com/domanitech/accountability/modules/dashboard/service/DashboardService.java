@@ -1,4 +1,4 @@
-﻿package com.domanitech.accountability.modules.dashboard.service;
+package com.domanitech.accountability.modules.dashboard.service;
 
 import com.domanitech.accountability.modules.accountabilities.core.entity.AccountabilityEntity;
 import com.domanitech.accountability.modules.accountabilities.core.enums.AccountabilityStatus;

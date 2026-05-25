@@ -1,4 +1,4 @@
-﻿package com.domanitech.accountability.modules.accountabilities.settings.entity;
+package com.domanitech.accountability.modules.accountabilities.settings.entity;
 
 import com.domanitech.accountability.modules.accountabilities.core.entity.AccountabilityEntity;
 import com.domanitech.accountability.shared.base.AbstractBaseEntity;

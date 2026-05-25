@@ -1,4 +1,4 @@
-﻿package com.domanitech.accountability.modules.accountabilities.core.controller;
+package com.domanitech.accountability.modules.accountabilities.core.controller;
 
 import com.domanitech.accountability.modules.accountabilities.comment.request.AddCommentRequest;
 import com.domanitech.accountability.modules.accountabilities.comment.response.AccountabilityCommentResponse;

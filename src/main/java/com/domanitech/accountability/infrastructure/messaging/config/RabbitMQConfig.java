@@ -1,4 +1,4 @@
-﻿package com.domanitech.accountability.infrastructure.messaging.config;
+package com.domanitech.accountability.infrastructure.messaging.config;
 
 import org.springframework.amqp.core.*;
 import org.springframework.amqp.rabbit.config.SimpleRabbitListenerContainerFactory;

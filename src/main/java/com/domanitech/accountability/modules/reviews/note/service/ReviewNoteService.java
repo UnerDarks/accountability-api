@@ -1,4 +1,4 @@
-﻿package com.domanitech.accountability.modules.reviews.note.service;
+package com.domanitech.accountability.modules.reviews.note.service;
 
 import com.domanitech.accountability.modules.identity.user.entity.UserEntity;
 import com.domanitech.accountability.modules.identity.user.repository.UserRepository;

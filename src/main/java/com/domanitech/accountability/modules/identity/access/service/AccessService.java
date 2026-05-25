@@ -1,4 +1,4 @@
-﻿package com.domanitech.accountability.modules.identity.access.service;
+package com.domanitech.accountability.modules.identity.access.service;
 
 import com.domanitech.accountability.infrastructure.messaging.event.AccessRequestApprovedEvent;
 import com.domanitech.accountability.infrastructure.messaging.event.AccessRequestCreatedEvent;

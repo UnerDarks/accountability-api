@@ -1,4 +1,4 @@
-﻿package com.domanitech.accountability.modules.support.controller;
+package com.domanitech.accountability.modules.support.controller;
 
 import com.domanitech.accountability.modules.support.message.request.SendMessageRequest;
 import com.domanitech.accountability.modules.support.message.response.MessageResponse;

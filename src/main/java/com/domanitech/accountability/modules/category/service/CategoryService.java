@@ -1,4 +1,4 @@
-﻿package com.domanitech.accountability.modules.category.service;
+package com.domanitech.accountability.modules.category.service;
 
 import com.domanitech.accountability.modules.category.entity.CategoryEntity;
 import com.domanitech.accountability.modules.category.mapper.CategoryMapper;

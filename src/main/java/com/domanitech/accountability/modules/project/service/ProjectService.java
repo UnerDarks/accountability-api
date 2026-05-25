@@ -1,4 +1,4 @@
-﻿package com.domanitech.accountability.modules.project.service;
+package com.domanitech.accountability.modules.project.service;
 
 import com.domanitech.accountability.modules.project.entity.ProjectEntity;
 import com.domanitech.accountability.modules.project.enums.ProjectStatus;

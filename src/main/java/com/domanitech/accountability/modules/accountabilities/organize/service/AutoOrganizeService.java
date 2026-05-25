@@ -1,4 +1,4 @@
-﻿package com.domanitech.accountability.modules.accountabilities.organize.service;
+package com.domanitech.accountability.modules.accountabilities.organize.service;
 
 import com.domanitech.accountability.modules.accountabilities.core.entity.AccountabilityEntity;
 import com.domanitech.accountability.modules.accountabilities.core.repository.AccountabilityRepository;

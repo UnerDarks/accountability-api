@@ -1,4 +1,4 @@
-﻿package com.domanitech.accountability.modules.accountabilities.historic.service;
+package com.domanitech.accountability.modules.accountabilities.historic.service;
 
 import com.domanitech.accountability.modules.accountabilities.core.entity.AccountabilityEntity;
 import com.domanitech.accountability.modules.accountabilities.core.enums.AccountabilityStatus;

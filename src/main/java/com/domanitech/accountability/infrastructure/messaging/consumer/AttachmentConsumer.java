@@ -1,4 +1,4 @@
-﻿package com.domanitech.accountability.infrastructure.messaging.consumer;
+package com.domanitech.accountability.infrastructure.messaging.consumer;
 
 import com.domanitech.accountability.infrastructure.messaging.config.AttachmentsProcessorsConfig;
 import com.domanitech.accountability.infrastructure.messaging.config.RabbitMQConfig;

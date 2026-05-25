@@ -1,4 +1,4 @@
-﻿package com.domanitech.accountability.modules.accountabilities.documents.file.service;
+package com.domanitech.accountability.modules.accountabilities.documents.file.service;
 
 import com.domanitech.accountability.modules.accountabilities.documents.file.entity.AccountabilityDocumentEntity;
 import com.domanitech.accountability.modules.accountabilities.documents.file.entity.DocumentFlagEntity;

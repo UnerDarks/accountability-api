@@ -1,4 +1,4 @@
-﻿package com.domanitech.accountability.modules.accountabilities.reconciliation.service;
+package com.domanitech.accountability.modules.accountabilities.reconciliation.service;
 
 import com.domanitech.accountability.modules.accountabilities.documents.file.entity.AccountabilityDocumentEntity;
 import com.domanitech.accountability.modules.accountabilities.documents.file.entity.AccountabilityDocumentOcrDetailsEntity;

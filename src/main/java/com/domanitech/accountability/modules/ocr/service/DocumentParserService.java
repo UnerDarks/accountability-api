@@ -1,4 +1,4 @@
-﻿package com.domanitech.accountability.modules.ocr.service;
+package com.domanitech.accountability.modules.ocr.service;
 
 import com.domanitech.accountability.modules.ocr.data.InvoiceExtractionResult;
 import com.domanitech.accountability.modules.ocr.data.ReceiptExtractionResult;

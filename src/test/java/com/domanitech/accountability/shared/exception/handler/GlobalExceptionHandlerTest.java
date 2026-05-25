@@ -1,4 +1,4 @@
-﻿package com.domanitech.accountability.shared.exception.handler;
+package com.domanitech.accountability.shared.exception.handler;
 
 import com.domanitech.accountability.shared.exception.error.ErrorResponse;
 import com.domanitech.accountability.shared.exception.http.BadRequestException;

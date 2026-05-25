@@ -1,4 +1,4 @@
-﻿package com.domanitech.accountability.modules.notification.service;
+package com.domanitech.accountability.modules.notification.service;
 
 import com.domanitech.accountability.modules.identity.user.entity.UserEntity;
 import com.domanitech.accountability.modules.identity.user.entity.UserRoleEntity;

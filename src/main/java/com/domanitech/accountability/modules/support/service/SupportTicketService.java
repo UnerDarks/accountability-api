@@ -1,4 +1,4 @@
-﻿package com.domanitech.accountability.modules.support.service;
+package com.domanitech.accountability.modules.support.service;
 
 import com.domanitech.accountability.modules.identity.user.entity.UserEntity;
 import com.domanitech.accountability.modules.identity.user.repository.UserRepository;

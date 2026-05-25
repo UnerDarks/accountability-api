@@ -1,4 +1,4 @@
-﻿package com.domanitech.accountability.modules.notification.email.service;
+package com.domanitech.accountability.modules.notification.email.service;
 
 import com.domanitech.accountability.infrastructure.messaging.event.AccessRequestApprovedEvent;
 import com.domanitech.accountability.infrastructure.messaging.event.AccessRequestCreatedEvent;
