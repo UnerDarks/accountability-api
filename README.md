@@ -2,6 +2,8 @@
 
 Sistema completo de prestação de contas desenvolvido pela **Domani Tech**. Permite que usuários criem, submetam e acompanhem prestações de contas com suporte a OCR automático de documentos fiscais (notas fiscais e recibos), processamento de relatórios Excel, revisão por múltiplos aprovadores e workflow configurável de aprovação.
 
+> **Frontend:** [UnerDarks/accountability-web](https://github.com/UnerDarks/accountability-web)
+
 ---
 
 ## Sumário
