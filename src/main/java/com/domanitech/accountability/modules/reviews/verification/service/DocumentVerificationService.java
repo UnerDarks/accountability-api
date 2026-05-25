@@ -1,4 +1,4 @@
-package com.domanitech.accountability.modules.reviews.verification.service;
+﻿package com.domanitech.accountability.modules.reviews.verification.service;
 
 import com.domanitech.accountability.modules.accountabilities.documents.file.entity.AccountabilityDocumentEntity;
 import com.domanitech.accountability.modules.accountabilities.documents.file.repository.AccountabilityDocumentRepository;
@@ -33,7 +33,7 @@ public class DocumentVerificationService {
     private final AccountabilityReviewRepository reviewRepository;
     private final UserRepository userRepository;
 
-    // ── Listar IDs verificados ────────────────────────────────────────────────
+    // Listar IDs verificados
 
     /**
      * Retorna apenas os IDs dos documentos verificados em um ciclo.
@@ -46,7 +46,7 @@ public class DocumentVerificationService {
         return verificationRepository.findDocumentIdsByReviewId(reviewId);
     }
 
-    // ── Marcar como verificado (idempotente) ──────────────────────────────────
+    // Marcar como verificado (idempotente)
 
     /**
      * Marca um documento como verificado dentro de um ciclo de revisão (operação idempotente).
@@ -83,7 +83,7 @@ public class DocumentVerificationService {
         return toResponse(verificationRepository.save(entity));
     }
 
-    // ── Desmarcar (remove verificação) ────────────────────────────────────────
+    // Desmarcar (remove verificação)
 
     /**
      * Remove a verificação de um documento em um ciclo de revisão.
@@ -99,7 +99,7 @@ public class DocumentVerificationService {
         verificationRepository.deleteByReviewIdAndDocumentId(reviewId, documentId);
     }
 
-    // ── Mapper ────────────────────────────────────────────────────────────────
+    // Mapper
 
     private DocumentVerificationResponse toResponse(DocumentVerificationEntity v) {
         return new DocumentVerificationResponse(

@@ -1,4 +1,4 @@
-package com.domanitech.accountability.modules.identity.access.service;
+﻿package com.domanitech.accountability.modules.identity.access.service;
 
 import com.domanitech.accountability.infrastructure.messaging.event.AccessRequestApprovedEvent;
 import com.domanitech.accountability.infrastructure.messaging.event.AccessRequestCreatedEvent;
@@ -46,7 +46,7 @@ public class AccessService {
     private final AccessRequestProducer producer;
     private final AuditService auditService;
 
-    // ─── Queries ───────────────────────────────────────────────────────────────
+    // Queries
 
     /**
      * Retorna todas as solicitações de acesso ordenadas pela data de criação (mais recentes primeiro).
@@ -83,7 +83,7 @@ public class AccessService {
                 .build();
     }
 
-    // ─── Commands ──────────────────────────────────────────────────────────────
+    // Commands
 
     /**
      * Registra uma nova solicitação de acesso ao sistema e publica o evento de criação via mensageria.

@@ -1,4 +1,4 @@
-package com.domanitech.accountability.modules.project.service;
+﻿package com.domanitech.accountability.modules.project.service;
 
 import com.domanitech.accountability.modules.project.entity.ProjectEntity;
 import com.domanitech.accountability.modules.project.enums.ProjectStatus;
@@ -119,7 +119,7 @@ public class ProjectService {
         log.info("Project {} deleted", entity.getCode());
     }
 
-    // ── helpers ──────────────────────────────────────────────────────────────
+    // helpers
 
     private ProjectEntity getOrThrow(UUID id) {
         return repository.findById(id)

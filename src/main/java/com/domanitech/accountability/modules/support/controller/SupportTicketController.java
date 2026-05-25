@@ -1,4 +1,4 @@
-package com.domanitech.accountability.modules.support.controller;
+﻿package com.domanitech.accountability.modules.support.controller;
 
 import com.domanitech.accountability.modules.support.message.request.SendMessageRequest;
 import com.domanitech.accountability.modules.support.message.response.MessageResponse;
@@ -38,7 +38,7 @@ public class SupportTicketController {
     private final SupportTicketService ticketService;
     private final SupportMessageService messageService;
 
-    // ── Ticket CRUD ───────────────────────────────────────────────────────
+    // Ticket CRUD
 
     /**
      * Abre um novo chamado de suporte para o usuário autenticado.
@@ -150,7 +150,7 @@ public class SupportTicketController {
         return ResponseEntity.ok(ticketService.updateStatus(id, request));
     }
 
-    // ── Messages ──────────────────────────────────────────────────────────
+    // Messages
 
     /**
      * Lista as mensagens de um chamado do usuário autenticado em ordem cronológica.

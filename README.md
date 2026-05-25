@@ -127,33 +127,33 @@ O sistema é organizado em **13 módulos de negócio** dentro de `com.domanitech
 
 ## Variáveis de Ambiente
 
-Todas as variáveis têm valores padrão para desenvolvimento local. Em produção, **sempre** forneça os valores reais via variáveis de ambiente ou secrets manager.
+Copie `.env.example` para `.env` e preencha todos os valores antes de executar. Nenhum segredo possui valor padrão — **todos são obrigatórios**.
 
 ### Banco de dados
 
-| Variável | Padrão | Descrição |
-|----------|--------|-----------|
-| `DATABASE_URL` | `jdbc:postgresql://localhost:5432/accountability` | URL JDBC do PostgreSQL |
-| `DATABASE_USERNAME` | `domani` | Usuário do banco |
-| `DATABASE_PASSWORD` | `Admin123` | Senha do banco |
+| Variável | Descrição |
+|----------|-----------|
+| `DATABASE_URL` | URL JDBC do PostgreSQL (ex.: `jdbc:postgresql://localhost:5432/accountability`) |
+| `DATABASE_USERNAME` | Usuário do banco |
+| `DATABASE_PASSWORD` | Senha do banco |
 
 ### JWT
 
-| Variável | Padrão | Descrição |
-|----------|--------|-----------|
-| `JWT_ACCESS_SECRET` | `my-access-secret-key-very-secure` | Chave HMAC-SHA256 do access token (min. 32 bytes) |
-| `JWT_REFRESH_SECRET` | `my-refresh-secret-key-very-secure` | Chave HMAC-SHA256 do refresh token |
-| `JWT_ADMIN_SECRET` | `my-admin-secret-key-very-secure-32chars` | Chave do admin token |
+| Variável | Descrição |
+|----------|-----------|
+| `JWT_ACCESS_SECRET` | Chave HMAC-SHA256 do access token (mín. 32 bytes) |
+| `JWT_REFRESH_SECRET` | Chave HMAC-SHA256 do refresh token |
+| `JWT_ADMIN_SECRET` | Chave do admin token |
 
 > **TTLs:** Access token = 15 min | Refresh token = 7 dias | Admin token = 8 horas
 
 ### E-mail
 
-| Variável | Padrão | Descrição |
-|----------|--------|-----------|
-| `MAIL_USERNAME` | `gsoaresribeiro40@gmail.com` | Remetente SMTP |
-| `MAIL_PASSWORD` | — | App password do Gmail |
-| `FRONTEND_URL` | `http://localhost:3000` | URL base usada nos links dos e-mails |
+| Variável | Descrição |
+|----------|-----------|
+| `MAIL_USERNAME` | Endereço Gmail usado como remetente SMTP |
+| `MAIL_PASSWORD` | App password do Gmail (Conta Google → Segurança → Senhas de app) |
+| `FRONTEND_URL` | URL base usada nos links dos e-mails (ex.: `http://localhost:3000`) |
 
 ### RabbitMQ
 

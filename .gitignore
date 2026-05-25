@@ -32,7 +32,7 @@ build/
 ### VS Code ###
 .vscode/
 
-# ─── Credenciais e segredos ───────────────────────────────────────────────────
+# Credenciais e segredos
 .env
 *.env
 .env.*
@@ -42,11 +42,11 @@ build/
 **/gcp/service-account.json
 service-account.json
 
-# ─── Ferramentas de IA ────────────────────────────────────────────────────────
+# Ferramentas de desenvolvimento
 .claude/
 .codex/
 .jules/
 
-# ─── SO / Editor ─────────────────────────────────────────────────────────────
+# SO / Editor
 .DS_Store
 Thumbs.db

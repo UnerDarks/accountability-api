@@ -1,4 +1,4 @@
-package com.domanitech.accountability.modules.accountabilities.core.controller;
+﻿package com.domanitech.accountability.modules.accountabilities.core.controller;
 
 import com.domanitech.accountability.modules.accountabilities.comment.request.AddCommentRequest;
 import com.domanitech.accountability.modules.accountabilities.comment.response.AccountabilityCommentResponse;
@@ -166,7 +166,7 @@ public class AccountabilityController {
         return ResponseEntity.noContent().build();
     }
 
-    // ── Report upload ─────────────────────────────────────────────────────────
+    // Report upload
 
     /**
      * Realiza o upload do arquivo de relatório de uma accountability.
@@ -191,7 +191,7 @@ public class AccountabilityController {
         return ResponseEntity.ok(service.uploadReport(id, file));
     }
 
-    // ── Expenses (document tab) ───────────────────────────────────────────────
+    // Expenses (document tab)
 
     /**
      * Retorna todas as despesas vinculadas a uma accountability.
@@ -216,7 +216,7 @@ public class AccountabilityController {
                 .body(expenseService.findAllByAccountabilityId(id));
     }
 
-    // ── Workflow ──────────────────────────────────────────────────────────────
+    // Workflow
 
     /**
      * Submete uma accountability para análise, alterando seu status para SUBMITTED.
@@ -242,7 +242,7 @@ public class AccountabilityController {
         return ResponseEntity.ok().build();
     }
 
-    // ── Histórico ─────────────────────────────────────────────────────────────
+    // Histórico
 
     /**
      * Retorna o histórico de transições de status de uma accountability, em ordem cronológica.
@@ -265,7 +265,7 @@ public class AccountabilityController {
         return ResponseEntity.ok(historicService.findByAccountabilityId(id));
     }
 
-    // ── Comentários ───────────────────────────────────────────────────────────
+    // Comentários
 
     /**
      * Retorna todos os comentários de uma accountability, em ordem cronológica.
@@ -315,7 +315,7 @@ public class AccountabilityController {
                 .body(commentService.add(id, request, userDetails.getUsername()));
     }
 
-    // ── Visão Geral ───────────────────────────────────────────────────────────
+    // Visão Geral
 
     /**
      * Retorna a visão geral (overview) de uma accountability, com métricas agregadas de
@@ -339,7 +339,7 @@ public class AccountabilityController {
         return ResponseEntity.ok(overviewService.getOverview(id));
     }
 
-    // ── Detalhes do Relatório ─────────────────────────────────────────────────
+    // Detalhes do Relatório
 
     /**
      * Retorna as linhas detalhadas do relatório Excel importado para uma accountability,
@@ -363,7 +363,7 @@ public class AccountabilityController {
         return ResponseEntity.ok(reportDetailsService.findByAccountabilityId(id));
     }
 
-    // ── Documentos para revisão ───────────────────────────────────────────────
+    // Documentos para revisão
 
     /**
      * Retorna todos os documentos de uma accountability agrupados com dados de OCR e

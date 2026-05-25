@@ -1,4 +1,4 @@
-package com.domanitech.accountability.modules.accountabilities.comment.service;
+﻿package com.domanitech.accountability.modules.accountabilities.comment.service;
 
 import com.domanitech.accountability.modules.accountabilities.comment.entity.AccountabilityCommentEntity;
 import com.domanitech.accountability.modules.accountabilities.comment.repository.AccountabilityCommentRepository;
@@ -28,7 +28,7 @@ public class AccountabilityCommentService {
     private final AccountabilityRepository accountabilityRepository;
     private final UserRepository userRepository;
 
-    // ── Add ───────────────────────────────────────────────────────────────────
+    // Add
 
     /**
      * Adiciona um novo comentário a uma accountability.
@@ -64,7 +64,7 @@ public class AccountabilityCommentService {
         return toResponse(saved);
     }
 
-    // ── List ──────────────────────────────────────────────────────────────────
+    // List
 
     /**
      * Retorna todos os comentários de uma accountability em ordem cronológica crescente.
@@ -81,7 +81,7 @@ public class AccountabilityCommentService {
                 .toList();
     }
 
-    // ── Mapper ────────────────────────────────────────────────────────────────
+    // Mapper
 
     private static AccountabilityCommentResponse toResponse(AccountabilityCommentEntity e) {
         return AccountabilityCommentResponse.builder()

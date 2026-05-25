@@ -1,4 +1,4 @@
-package com.domanitech.accountability.modules.category.service;
+﻿package com.domanitech.accountability.modules.category.service;
 
 import com.domanitech.accountability.modules.category.entity.CategoryEntity;
 import com.domanitech.accountability.modules.category.repository.CategoryRepository;
@@ -33,7 +33,7 @@ class CategoryServiceTest {
     @InjectMocks
     private CategoryService service;
 
-    // ── create ────────────────────────────────────────────────────────────────
+    // create
 
     @Test
     void create_whenNameIsUnique_savesAndReturnsResponse() {
@@ -60,7 +60,7 @@ class CategoryServiceTest {
         verify(repository, never()).save(any());
     }
 
-    // ── findAll ───────────────────────────────────────────────────────────────
+    // findAll
 
     @Test
     void findAll_returnsMappedResponsesForAllEntities() {
@@ -82,7 +82,7 @@ class CategoryServiceTest {
         assertThat(service.findAll()).isEmpty();
     }
 
-    // ── findById ──────────────────────────────────────────────────────────────
+    // findById
 
     @Test
     void findById_whenFound_returnsResponse() {
@@ -107,7 +107,7 @@ class CategoryServiceTest {
                 .hasMessageContaining(id.toString());
     }
 
-    // ── update ────────────────────────────────────────────────────────────────
+    // update
 
     @Test
     void update_whenFoundAndNameUnchanged_savesAndReturnsResponse() {
@@ -162,7 +162,7 @@ class CategoryServiceTest {
                 .isInstanceOf(NotFoundException.class);
     }
 
-    // ── delete ────────────────────────────────────────────────────────────────
+    // delete
 
     @Test
     void delete_whenFound_softDeletesEntity() {
@@ -189,7 +189,7 @@ class CategoryServiceTest {
                 .isInstanceOf(NotFoundException.class);
     }
 
-    // ── helpers ───────────────────────────────────────────────────────────────
+    // helpers
 
     private CategoryEntity categoryEntity(String name, String description) {
         CategoryEntity e = CategoryEntity.builder()

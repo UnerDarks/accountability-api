@@ -1,4 +1,4 @@
-package com.domanitech.accountability.modules.notification.service;
+﻿package com.domanitech.accountability.modules.notification.service;
 
 import com.domanitech.accountability.modules.identity.user.entity.UserEntity;
 import com.domanitech.accountability.modules.identity.user.entity.UserRoleEntity;
@@ -35,7 +35,7 @@ public class NotificationService {
     private final UserRoleRepository     userRoleRepo;
     private final RoleRepository         roleRepo;
 
-    // ── Create ────────────────────────────────────────────────────────────────
+    // Create
 
     /**
      * Cria uma notificação para um usuário identificado pelo seu UUID.
@@ -103,7 +103,7 @@ public class NotificationService {
         }, () -> log.warn("Role '{}' não encontrada — notificação ignorada", roleName));
     }
 
-    // ── Read ──────────────────────────────────────────────────────────────────
+    // Read
 
     /**
      * Lista as notificações do usuário identificado pelo e-mail, ordenadas da mais recente para a mais antiga.
@@ -138,7 +138,7 @@ public class NotificationService {
                 .orElse(0L);
     }
 
-    // ── Update ────────────────────────────────────────────────────────────────
+    // Update
 
     /**
      * Marca uma notificação específica como lida, garantindo que ela pertence ao usuário autenticado.
@@ -172,7 +172,7 @@ public class NotificationService {
                 notificationRepo.markAllReadByUserId(user.getId()));
     }
 
-    // ── Helpers ───────────────────────────────────────────────────────────────
+    // Helpers
 
     private void save(UserEntity user, NotificationType type,
                       String title, String body, String link) {

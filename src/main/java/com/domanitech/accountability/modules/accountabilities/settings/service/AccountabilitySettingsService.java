@@ -1,4 +1,4 @@
-package com.domanitech.accountability.modules.accountabilities.settings.service;
+﻿package com.domanitech.accountability.modules.accountabilities.settings.service;
 
 import com.domanitech.accountability.modules.accountabilities.core.entity.AccountabilityEntity;
 import com.domanitech.accountability.modules.accountabilities.core.repository.AccountabilityRepository;
@@ -29,7 +29,7 @@ public class AccountabilitySettingsService {
     private final AccountabilitySettingsRepository settingsRepository;
     private final AccountabilityRepository accountabilityRepository;
 
-    // ─── Internal helper ──────────────────────────────────────────────────────
+    // Internal helper
 
     private AccountabilitySettingsEntity getOrCreate(UUID accountabilityId) {
         return settingsRepository.findByAccountabilityId(accountabilityId)
@@ -45,7 +45,7 @@ public class AccountabilitySettingsService {
                 });
     }
 
-    // ─── Document Settings ────────────────────────────────────────────────────
+    // Document Settings
 
     /**
      * Retorna as configurações de documentos de uma accountability.
@@ -81,7 +81,7 @@ public class AccountabilitySettingsService {
         return toDocumentResponse(settingsRepository.save(settings));
     }
 
-    // ─── Validation Settings ──────────────────────────────────────────────────
+    // Validation Settings
 
     /**
      * Retorna as configurações de validação de uma accountability.
@@ -120,7 +120,7 @@ public class AccountabilitySettingsService {
         return toValidationResponse(settingsRepository.save(settings));
     }
 
-    // ─── Notification Settings ────────────────────────────────────────────────
+    // Notification Settings
 
     /**
      * Retorna as configurações de notificação de uma accountability.
@@ -158,7 +158,7 @@ public class AccountabilitySettingsService {
         return toNotificationResponse(settingsRepository.save(settings));
     }
 
-    // ─── Mappers ──────────────────────────────────────────────────────────────
+    // Mappers
 
     private DocumentSettingsResponse toDocumentResponse(AccountabilitySettingsEntity s) {
         return DocumentSettingsResponse.builder()

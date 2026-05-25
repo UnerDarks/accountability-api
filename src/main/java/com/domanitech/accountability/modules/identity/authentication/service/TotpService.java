@@ -1,4 +1,4 @@
-package com.domanitech.accountability.modules.identity.authentication.service;
+﻿package com.domanitech.accountability.modules.identity.authentication.service;
 
 import com.domanitech.accountability.modules.identity.user.entity.UserEntity;
 import com.domanitech.accountability.modules.identity.user.repository.UserRepository;
@@ -32,7 +32,7 @@ public class TotpService {
 
     private final UserRepository userRepository;
 
-    // ── Generate a new secret and QR code URI (does NOT enable TOTP yet) ────
+    // Generate a new secret and QR code URI (does NOT enable TOTP yet)
 
     /**
      * Gera um novo segredo TOTP e o QR code correspondente para o usuário informado.
@@ -59,7 +59,7 @@ public class TotpService {
         return new TotpSetupResult(secret, qrCodeUri);
     }
 
-    // ── Confirm setup: verify code + enable TOTP ─────────────────────────────
+    // Confirm setup: verify code + enable TOTP
 
     /**
      * Confirma a configuração do TOTP verificando o primeiro código fornecido pelo usuário.
@@ -86,7 +86,7 @@ public class TotpService {
         userRepository.save(user);
     }
 
-    // ── Verify a code for an already-enabled user ─────────────────────────────
+    // Verify a code for an already-enabled user
 
     /**
      * Verifica um código TOTP para um usuário que já possui o TOTP habilitado.
@@ -109,7 +109,7 @@ public class TotpService {
         }
     }
 
-    // ── Status check ──────────────────────────────────────────────────────────
+    // Status check
 
     /**
      * Verifica se o TOTP está habilitado para o usuário informado.
@@ -123,7 +123,7 @@ public class TotpService {
         return user.isTotpEnabled();
     }
 
-    // ── Helpers ───────────────────────────────────────────────────────────────
+    // Helpers
 
     private boolean isValidCode(String secret, String code) {
         TimeProvider timeProvider = new SystemTimeProvider();
@@ -158,7 +158,7 @@ public class TotpService {
                 .orElseThrow(() -> new NotFoundException("Usuário não encontrado."));
     }
 
-    // ── Result record ─────────────────────────────────────────────────────────
+    // Result record
 
     public record TotpSetupResult(String secret, String qrCodeUri) {}
 }

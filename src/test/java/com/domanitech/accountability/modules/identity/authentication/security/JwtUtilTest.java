@@ -1,4 +1,4 @@
-package com.domanitech.accountability.modules.identity.authentication.security;
+﻿package com.domanitech.accountability.modules.identity.authentication.security;
 
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
@@ -31,7 +31,7 @@ class JwtUtilTest {
         jwtUtil.init();
     }
 
-    // ── Access token ──────────────────────────────────────────────────────────
+    // Access token
 
     @Test
     void generateAccessToken_returnsNonBlankToken() {
@@ -62,7 +62,7 @@ class JwtUtilTest {
         assertThat(jwtUtil.validateAccessToken(refreshToken)).isFalse();
     }
 
-    // ── Refresh token ─────────────────────────────────────────────────────────
+    // Refresh token
 
     @Test
     void generateRefreshToken_returnsNonBlankToken() {
@@ -100,7 +100,7 @@ class JwtUtilTest {
         assertThat(expiration).isAfter(Instant.now());
     }
 
-    // ── Admin token ───────────────────────────────────────────────────────────
+    // Admin token
 
     @Test
     void generateAdminToken_returnsNonBlankToken() {
@@ -126,7 +126,7 @@ class JwtUtilTest {
         assertThat(jwtUtil.extractEmailFromAdminToken(token)).isEqualTo(email);
     }
 
-    // ── Distinctness ──────────────────────────────────────────────────────────
+    // Distinctness
 
     @Test
     void accessAndRefreshTokensForSameEmail_areDifferent() {

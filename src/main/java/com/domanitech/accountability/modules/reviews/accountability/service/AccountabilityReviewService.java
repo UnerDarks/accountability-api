@@ -1,4 +1,4 @@
-package com.domanitech.accountability.modules.reviews.accountability.service;
+﻿package com.domanitech.accountability.modules.reviews.accountability.service;
 
 import com.domanitech.accountability.modules.accountabilities.core.entity.AccountabilityEntity;
 import com.domanitech.accountability.modules.accountabilities.core.enums.AccountabilityStatus;
@@ -45,7 +45,7 @@ public class AccountabilityReviewService {
     private final WorkflowEngineService workflowEngineService;
     private final AccountabilityHistoricService historicService;
 
-    // ── Start review ──────────────────────────────────────────────────────────
+    // Start review
 
     /**
      * Inicia um ciclo de revisão para a accountability informada.
@@ -115,7 +115,7 @@ public class AccountabilityReviewService {
         return AccountabilityReviewMapper.toResponse(saved);
     }
 
-    // ── Return to finance (ajuste) ────────────────────────────────────────────
+    // Return to finance (ajuste)
 
     /**
      * Devolve a prestação de contas ao financeiro para ajustes.
@@ -166,7 +166,7 @@ public class AccountabilityReviewService {
         return AccountabilityReviewMapper.toResponse(saved);
     }
 
-    // ── Approve ───────────────────────────────────────────────────────────────
+    // Approve
 
     /**
      * Aprova a prestação de contas após a revisão estar concluída.
@@ -212,7 +212,7 @@ public class AccountabilityReviewService {
         return AccountabilityReviewMapper.toResponse(saved);
     }
 
-    // ── Reject ────────────────────────────────────────────────────────────────
+    // Reject
 
     /**
      * Rejeita a prestação de contas durante o ciclo de revisão em andamento.
@@ -260,7 +260,7 @@ public class AccountabilityReviewService {
         return AccountabilityReviewMapper.toResponse(saved);
     }
 
-    // ── Complete review ───────────────────────────────────────────────────────
+    // Complete review
 
     /**
      * Conclui o ciclo de revisão após todos os itens de despesa terem sido aprovados.
@@ -325,7 +325,7 @@ public class AccountabilityReviewService {
         return AccountabilityReviewMapper.toResponse(saved);
     }
 
-    // ── Query ─────────────────────────────────────────────────────────────────
+    // Query
 
     /**
      * Retorna o histórico completo de ciclos de revisão de uma prestação de contas,

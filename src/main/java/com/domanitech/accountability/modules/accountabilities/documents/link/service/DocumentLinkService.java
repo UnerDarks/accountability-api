@@ -1,4 +1,4 @@
-package com.domanitech.accountability.modules.accountabilities.documents.link.service;
+﻿package com.domanitech.accountability.modules.accountabilities.documents.link.service;
 
 import com.domanitech.accountability.modules.accountabilities.documents.file.entity.AccountabilityDocumentEntity;
 import com.domanitech.accountability.modules.accountabilities.documents.file.entity.AccountabilityDocumentOcrDetailsEntity;
@@ -113,7 +113,7 @@ public class DocumentLinkService {
                 .toList();
     }
 
-    // ── mappers ──────────────────────────────────────────────────────────────
+    // mappers
 
     private DocumentLinkResponse toResponse(DocumentLinkEntity link) {
         return new DocumentLinkResponse(

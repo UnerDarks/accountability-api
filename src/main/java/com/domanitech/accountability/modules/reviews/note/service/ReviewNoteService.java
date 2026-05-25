@@ -1,4 +1,4 @@
-package com.domanitech.accountability.modules.reviews.note.service;
+﻿package com.domanitech.accountability.modules.reviews.note.service;
 
 import com.domanitech.accountability.modules.identity.user.entity.UserEntity;
 import com.domanitech.accountability.modules.identity.user.repository.UserRepository;
@@ -29,7 +29,7 @@ public class ReviewNoteService {
     private final AccountabilityReviewRepository reviewRepository;
     private final UserRepository userRepository;
 
-    // ── Listar ───────────────────────────────────────────────────────────────
+    // Listar
 
     /**
      * Lista todas as anotações de um ciclo de revisão, ordenadas cronologicamente.
@@ -49,7 +49,7 @@ public class ReviewNoteService {
                 .toList();
     }
 
-    // ── Adicionar ─────────────────────────────────────────────────────────────
+    // Adicionar
 
     /**
      * Adiciona uma nova anotação ao ciclo de revisão informado.
@@ -77,7 +77,7 @@ public class ReviewNoteService {
         return toResponse(noteRepository.save(note));
     }
 
-    // ── Excluir ───────────────────────────────────────────────────────────────
+    // Excluir
 
     /**
      * Remove uma anotação de um ciclo de revisão.
@@ -99,7 +99,7 @@ public class ReviewNoteService {
         noteRepository.delete(note);
     }
 
-    // ── Mapper ────────────────────────────────────────────────────────────────
+    // Mapper
 
     private ReviewNoteResponse toResponse(ReviewNoteEntity note) {
         return new ReviewNoteResponse(

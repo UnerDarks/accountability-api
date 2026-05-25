@@ -1,4 +1,4 @@
-package com.domanitech.accountability.modules.accountabilities.reconciliation.response;
+﻿package com.domanitech.accountability.modules.accountabilities.reconciliation.response;
 
 import com.domanitech.accountability.modules.accountabilities.documents.file.enums.AccountabilityDocumentStatus;
 import com.domanitech.accountability.modules.accountabilities.documents.file.enums.AccountabilityDocumentType;
@@ -17,17 +17,17 @@ public record DebugMatchResult(
         AccountabilityDocumentType documentType,
         AccountabilityDocumentStatus status,
 
-        // ── OCR extraído ──────────────────────────────────────────────────────
+        // OCR extraído
         String ocrNumber,           // raw, ex: "NF-001234"
         String ocrNumberNormalized, // normalizado, ex: "1234"
         BigDecimal ocrAmount,
         LocalDate  ocrDate,
 
-        // ── Resultado do matching ─────────────────────────────────────────────
+        // Resultado do matching
         String matchTier,           // TIER1_NUMBER | TIER2_AMOUNT_DATE | NO_MATCH | NO_OCR | SKIPPED
         boolean hasDocumentBefore,
         boolean hasDocumentAfter,
 
-        // ── Contexto do relatório ─────────────────────────────────────────────
+        // Contexto do relatório
         int reportRowsTotal
 ) {}

@@ -1,4 +1,4 @@
-package com.domanitech.accountability.modules.accountabilities.reconciliation.service;
+﻿package com.domanitech.accountability.modules.accountabilities.reconciliation.service;
 
 import com.domanitech.accountability.modules.accountabilities.documents.file.entity.AccountabilityDocumentEntity;
 import com.domanitech.accountability.modules.accountabilities.documents.file.entity.AccountabilityDocumentOcrDetailsEntity;
@@ -147,7 +147,7 @@ public class ReconciliationService {
         return buildSummary(nfs, receipts, ocrMap, items);
     }
 
-    // ── Algoritmos de matching ────────────────────────────────────────────────
+    // Algoritmos de matching
 
     private AccountabilityDocumentEntity findByDocumentNumber(
             AccountabilityDocumentOcrDetailsEntity nfOcr,
@@ -260,7 +260,7 @@ public class ReconciliationService {
                 .orElse(null);
     }
 
-    // ── Detecção de discrepâncias ─────────────────────────────────────────────
+    // Detecção de discrepâncias
 
     private List<DiscrepancyType> detectDiscrepancies(
             AccountabilityDocumentOcrDetailsEntity nfOcr,
@@ -307,7 +307,7 @@ public class ReconciliationService {
         return issues;
     }
 
-    // ── Builders de resposta ──────────────────────────────────────────────────
+    // Builders de resposta
 
     private ReconciliationItemResponse buildItem(
             ReconciliationStatus status,
@@ -427,7 +427,7 @@ public class ReconciliationService {
                 BigDecimal.ZERO, BigDecimal.ZERO, BigDecimal.ZERO, List.of());
     }
 
-    // ── Utilitários ───────────────────────────────────────────────────────────
+    // Utilitários
 
     /** Remove pontos, traços, barras e espaços; converte para maiúsculo. Bom para CNPJ e nº documento. */
     private String normalize(String s) {
@@ -457,7 +457,7 @@ public class ReconciliationService {
         return nfAmt.subtract(receiptAmt).setScale(2, RoundingMode.HALF_UP);
     }
 
-    // ── Levenshtein ───────────────────────────────────────────────────────────
+    // Levenshtein
 
     /**
      * Distância de edição clássica (Wagner-Fischer) entre duas strings.

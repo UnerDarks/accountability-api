@@ -1,4 +1,4 @@
-package com.domanitech.accountability.infrastructure.messaging.consumer;
+﻿package com.domanitech.accountability.infrastructure.messaging.consumer;
 
 import com.domanitech.accountability.infrastructure.messaging.config.AttachmentsProcessorsConfig;
 import com.domanitech.accountability.infrastructure.messaging.config.RabbitMQConfig;
@@ -99,7 +99,7 @@ public class AttachmentConsumer {
         }
     }
 
-    // ── OCR: RECEIPT / INVOICE ────────────────────────────────────────────────
+    // OCR: RECEIPT / INVOICE
 
     private void processOcrDocument(AttachmentUploadedEvent event,
                                      AttachmentEntity attachment,
@@ -143,7 +143,7 @@ public class AttachmentConsumer {
         attachmentRepository.save(attachment);
     }
 
-    // ── EXCEL REPORT ──────────────────────────────────────────────────────────
+    // EXCEL REPORT
 
     private void processExcelReport(AttachmentEntity attachment, byte[] file) {
         attachment.setStatus(AttachmentStatus.PROCESSING);

@@ -1,4 +1,4 @@
-package com.domanitech.accountability.modules.accountabilities.historic.service;
+﻿package com.domanitech.accountability.modules.accountabilities.historic.service;
 
 import com.domanitech.accountability.modules.accountabilities.core.entity.AccountabilityEntity;
 import com.domanitech.accountability.modules.accountabilities.core.enums.AccountabilityStatus;
@@ -24,13 +24,13 @@ public class AccountabilityHistoricService {
 
     private final AccountabilityHistoricRepository repository;
 
-    // ── Roles ─────────────────────────────────────────────────────────────────
+    // Roles
     public static final String ROLE_SISTEMA   = "Sistema";
     public static final String ROLE_USUARIO   = "Usuário";
     public static final String ROLE_REVISOR   = "Revisor";
     public static final String ROLE_APROVADOR = "Aprovador";
 
-    // ── Record ────────────────────────────────────────────────────────────────
+    // Record
 
     /**
      * Registra uma transição de status.
@@ -68,7 +68,7 @@ public class AccountabilityHistoricService {
                 accountability.getId(), fromStatus, toStatus, actorName, actorRole);
     }
 
-    // ── Query ─────────────────────────────────────────────────────────────────
+    // Query
 
     /**
      * Retorna o histórico de transições de uma accountability em ordem cronológica crescente.
@@ -84,7 +84,7 @@ public class AccountabilityHistoricService {
                 .toList();
     }
 
-    // ── Mapper ────────────────────────────────────────────────────────────────
+    // Mapper
 
     private static AccountabilityHistoricResponse toResponse(AccountabilityHistoricEntity e) {
         return AccountabilityHistoricResponse.builder()

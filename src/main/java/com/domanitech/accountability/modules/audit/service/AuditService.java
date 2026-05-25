@@ -1,4 +1,4 @@
-package com.domanitech.accountability.modules.audit.service;
+﻿package com.domanitech.accountability.modules.audit.service;
 
 import com.domanitech.accountability.modules.audit.entity.AuditLogEntity;
 import com.domanitech.accountability.modules.audit.enums.AuditAction;
@@ -31,7 +31,7 @@ public class AuditService {
 
     private final AuditLogRepository repository;
 
-    // ─── Write ────────────────────────────────────────────────────────────────
+    // Write
 
     /**
      * Registra uma entrada no log de auditoria em uma nova transação independente.
@@ -61,7 +61,7 @@ public class AuditService {
                 .build());
     }
 
-    // ─── Read ─────────────────────────────────────────────────────────────────
+    // Read
 
     /**
      * Consulta o log de auditoria com filtros opcionais, retornando os registros paginados

@@ -1,4 +1,4 @@
-package com.domanitech.accountability.modules.accountabilities.settings.controller;
+﻿package com.domanitech.accountability.modules.accountabilities.settings.controller;
 
 import com.domanitech.accountability.modules.accountabilities.settings.request.UpdateDocumentSettingsRequest;
 import com.domanitech.accountability.modules.accountabilities.settings.request.UpdateNotificationSettingsRequest;
@@ -32,7 +32,7 @@ public class AccountabilitySettingsController {
 
     private final AccountabilitySettingsService service;
 
-    // ─── Documents ────────────────────────────────────────────────────────────
+    // Documents
 
     /**
      * Retorna as configurações de documentos de uma accountability.
@@ -76,7 +76,7 @@ public class AccountabilitySettingsController {
         return ResponseEntity.ok(service.updateDocumentSettings(id, req));
     }
 
-    // ─── Validations ──────────────────────────────────────────────────────────
+    // Validations
 
     /**
      * Retorna as configurações de validação de uma accountability.
@@ -120,7 +120,7 @@ public class AccountabilitySettingsController {
         return ResponseEntity.ok(service.updateValidationSettings(id, req));
     }
 
-    // ─── Notifications ────────────────────────────────────────────────────────
+    // Notifications
 
     /**
      * Retorna as configurações de notificação de uma accountability.

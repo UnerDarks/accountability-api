@@ -1,4 +1,4 @@
-package com.domanitech.accountability.shared.exception.handler;
+﻿package com.domanitech.accountability.shared.exception.handler;
 
 import com.domanitech.accountability.shared.exception.error.ErrorResponse;
 import com.domanitech.accountability.shared.exception.http.BadRequestException;
@@ -26,7 +26,7 @@ class GlobalExceptionHandlerTest {
         request.setRequestURI("/api/test");
     }
 
-    // ── resolveStatus for each BusinessException subtype ──────────────────────
+    // resolveStatus for each BusinessException subtype
 
     @Test
     void handleBaseException_forNotFoundException_returns404() {
@@ -76,7 +76,7 @@ class GlobalExceptionHandlerTest {
         assertThat(response.getBody().status()).isEqualTo(401);
     }
 
-    // ── timestamp and path are always present ─────────────────────────────────
+    // timestamp and path are always present
 
     @Test
     void handleBaseException_responseBodyHasTimestampAndPath() {
@@ -87,7 +87,7 @@ class GlobalExceptionHandlerTest {
         assertThat(response.getBody().path()).isEqualTo("/api/test");
     }
 
-    // ── unexpected exceptions ─────────────────────────────────────────────────
+    // unexpected exceptions
 
     @Test
     void handleUnexpected_returns500() {

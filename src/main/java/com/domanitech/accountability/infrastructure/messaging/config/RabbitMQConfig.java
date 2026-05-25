@@ -1,4 +1,4 @@
-package com.domanitech.accountability.infrastructure.messaging.config;
+﻿package com.domanitech.accountability.infrastructure.messaging.config;
 
 import org.springframework.amqp.core.*;
 import org.springframework.amqp.rabbit.config.SimpleRabbitListenerContainerFactory;
@@ -44,7 +44,7 @@ public class RabbitMQConfig {
     public static final String ACCOUNTABILITY_REPORT_DLQ = "accountability.report.uploaded.dlq";
     public static final String ACCOUNTABILITY_REPORT_DLQ_ROUTING_KEY = "accountability.report.uploaded.dlq";
 
-    // ── Accountability Document OCR ───────────────────────────────────────────
+    // Accountability Document OCR
     public static final String DOCUMENT_OCR_QUEUE       = "accountability.document.ocr.requested.queue";
     public static final String DOCUMENT_OCR_ROUTING_KEY = "accountability.document.ocr.requested";
     public static final String DOCUMENT_OCR_DLQ         = "accountability.document.ocr.requested.dlq";
@@ -185,7 +185,7 @@ public class RabbitMQConfig {
     }
 
 
-    // ── Accountability Report ─────────────────────────────────────────────────
+    // Accountability Report
 
     @Bean
     public Queue accountabilityReportQueue() {
@@ -219,7 +219,7 @@ public class RabbitMQConfig {
                 .with(ACCOUNTABILITY_REPORT_DLQ_ROUTING_KEY);
     }
 
-    // ── Accountability Document OCR beans ─────────────────────────────────────
+    // Accountability Document OCR beans
 
     @Bean
     public Queue documentOcrQueue() {

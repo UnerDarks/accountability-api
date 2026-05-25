@@ -1,4 +1,4 @@
-package com.domanitech.accountability.modules.accountabilities.reconciliation;
+﻿package com.domanitech.accountability.modules.accountabilities.reconciliation;
 
 import com.domanitech.accountability.modules.accountabilities.details.entity.AccountabilityReportDetailsEntity;
 import com.domanitech.accountability.modules.accountabilities.details.repository.AccountabilityReportDetailsRepository;
@@ -52,7 +52,7 @@ public class DocumentMatchingService {
     private final AccountabilityFolderRepository        folderRepository;
     private final AccountabilityDocumentOcrRepository   ocrRepository;
 
-    // ── API pública ──────────────────────────────────────────────────────────
+    // API pública
 
     /**
      * Verifica se um documento OCR tem correspondência em alguma linha do relatório.
@@ -76,7 +76,7 @@ public class DocumentMatchingService {
 
         UUID docId = ocr.getDocument() != null ? ocr.getDocument().getId() : null;
 
-        // ── Tier 1: número do documento normalizado ──────────────────────────
+        // Tier 1: número do documento normalizado
         String normalizedOcr = normalizeDocumentNumber(ocr.getDocumentNumber());
         if (normalizedOcr != null) {
             Optional<AccountabilityReportDetailsEntity> hit = rows.stream()
@@ -89,7 +89,7 @@ public class DocumentMatchingService {
             }
         }
 
-        // ── Tier 2: valor + data ─────────────────────────────────────────────
+        // Tier 2: valor + data
         LocalDate date = ocr.getDocumentDate();
         if (date != null) {
             for (BigDecimal candidate : candidateAmounts(type, ocr)) {
@@ -215,7 +215,7 @@ public class DocumentMatchingService {
 
             boolean before = doc.isHasDocument();
 
-            // ── BANK_STATEMENT / SUPPORTING_DOCUMENT — pulados ───────────────
+            // BANK_STATEMENT / SUPPORTING_DOCUMENT — pulados
             if (doc.getDocumentType() == AccountabilityDocumentType.BANK_STATEMENT
                     || doc.getDocumentType() == AccountabilityDocumentType.SUPPORTING_DOCUMENT) {
                 results.add(new DebugMatchResult(
@@ -225,7 +225,7 @@ public class DocumentMatchingService {
                 continue;
             }
 
-            // ── Sem OCR ainda ─────────────────────────────────────────────────
+            // Sem OCR ainda
             if (doc.getStatus() != AccountabilityDocumentStatus.OCR_COMPLETED) {
                 results.add(new DebugMatchResult(
                         doc.getId(), doc.getFileName(), doc.getDocumentType(), doc.getStatus(),
@@ -243,7 +243,7 @@ public class DocumentMatchingService {
                 continue;
             }
 
-            // ── Tier 1: número normalizado ────────────────────────────────────
+            // Tier 1: número normalizado
             String rawNumber        = ocr.getDocumentNumber();
             String normalizedNumber = normalizeDocumentNumber(rawNumber);
             LocalDate date          = ocr.getDocumentDate();
@@ -299,7 +299,7 @@ public class DocumentMatchingService {
         return results;
     }
 
-    // ── helpers ──────────────────────────────────────────────────────────────
+    // helpers
 
     /**
      * Normaliza um número de documento para comparação:

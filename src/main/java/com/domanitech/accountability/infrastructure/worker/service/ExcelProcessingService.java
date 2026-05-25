@@ -1,4 +1,4 @@
-package com.domanitech.accountability.infrastructure.worker.service;
+﻿package com.domanitech.accountability.infrastructure.worker.service;
 
 import com.domanitech.accountability.infrastructure.worker.data.ExcelReportRow;
 import lombok.extern.slf4j.Slf4j;
@@ -57,7 +57,7 @@ public class ExcelProcessingService {
 
             Sheet sheet = workbook.getSheetAt(0);
 
-            // ── 1. Lê o header e monta o mapa nome → índice ──────────────
+            // 1. Lê o header e monta o mapa nome → índice
             Row headerRow = null;
             int headerIndex = -1;
 
@@ -93,7 +93,7 @@ public class ExcelProcessingService {
                     H_EMISSION_DATE, H_REALIZATION_DATE,
                     H_NET_EMISSION, H_REALIZED_VALUE);
 
-            // ── 2. Lê os dados a partir da linha seguinte ao header ───────
+            // 2. Lê os dados a partir da linha seguinte ao header
             for (int i = headerIndex + 1; i <= sheet.getLastRowNum(); i++) {
 
                 Row row = sheet.getRow(i);
@@ -131,7 +131,7 @@ public class ExcelProcessingService {
         return rows;
     }
 
-    // ── Lê o header e monta mapa: nome normalizado → índice ──────────────
+    // Lê o header e monta mapa: nome normalizado → índice
 
     private Map<String, Integer> buildColumnMap(Row headerRow) {
         Map<String, Integer> map = new HashMap<>();
@@ -174,7 +174,7 @@ public class ExcelProcessingService {
                 .toLowerCase();
     }
 
-    // ── Helpers de leitura de célula ──────────────────────────────────────
+    // Helpers de leitura de célula
 
     private String getCellString(Row row, int col) {
         if (col < 0) return null;

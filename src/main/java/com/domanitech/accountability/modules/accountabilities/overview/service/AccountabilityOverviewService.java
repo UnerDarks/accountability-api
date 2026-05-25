@@ -1,4 +1,4 @@
-package com.domanitech.accountability.modules.accountabilities.overview.service;
+﻿package com.domanitech.accountability.modules.accountabilities.overview.service;
 
 import com.domanitech.accountability.modules.accountabilities.details.repository.AccountabilityReportDetailsRepository;
 import com.domanitech.accountability.modules.accountabilities.documents.file.entity.AccountabilityDocumentEntity;
@@ -93,7 +93,7 @@ public class AccountabilityOverviewService {
         );
     }
 
-    // ── Helpers ──────────────────────────────────────────────────────────────
+    // Helpers
 
     private long count(List<AccountabilityDocumentEntity> docs, AccountabilityDocumentStatus status) {
         return docs.stream().filter(d -> d.getStatus() == status).count();

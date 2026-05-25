@@ -1,4 +1,4 @@
-package com.domanitech.accountability.modules.accountabilities.core.service;
+﻿package com.domanitech.accountability.modules.accountabilities.core.service;
 
 import com.domanitech.accountability.infrastructure.storage.service.StorageService;
 import com.domanitech.accountability.modules.accountabilities.core.entity.AccountabilityEntity;
@@ -48,7 +48,7 @@ class AccountabilityServiceTest {
 
     private static final String EMAIL = "user@test.com";
 
-    // ── create ────────────────────────────────────────────────────────────────
+    // create
 
     @Test
     void create_whenTitleIsUnique_savesAndReturnsResponse() {
@@ -105,7 +105,7 @@ class AccountabilityServiceTest {
                 .hasMessageContaining(projectId.toString());
     }
 
-    // ── findById ──────────────────────────────────────────────────────────────
+    // findById
 
     @Test
     void findById_whenFound_returnsResponse() {
@@ -129,7 +129,7 @@ class AccountabilityServiceTest {
                 .hasMessageContaining(id.toString());
     }
 
-    // ── findAll ───────────────────────────────────────────────────────────────
+    // findAll
 
     @Test
     void findAll_returnsMappedList() {
@@ -145,7 +145,7 @@ class AccountabilityServiceTest {
                 .containsExactly("R1", "R2");
     }
 
-    // ── update ────────────────────────────────────────────────────────────────
+    // update
 
     @Test
     void update_whenFoundAndTitleUnchanged_savesAndReturns() {
@@ -182,7 +182,7 @@ class AccountabilityServiceTest {
                 .isInstanceOf(NotFoundException.class);
     }
 
-    // ── delete ────────────────────────────────────────────────────────────────
+    // delete
 
     @Test
     void delete_whenFound_softDeletesAndRecordsHistoric() {
@@ -212,7 +212,7 @@ class AccountabilityServiceTest {
                 .isInstanceOf(NotFoundException.class);
     }
 
-    // ── sendToReview ──────────────────────────────────────────────────────────
+    // sendToReview
 
     @Test
     void sendToReview_changesStatusToSubmitted() {
@@ -231,7 +231,7 @@ class AccountabilityServiceTest {
         verify(repository).save(entity);
     }
 
-    // ── helpers ───────────────────────────────────────────────────────────────
+    // helpers
 
     private UserEntity user(String email) {
         UserEntity u = UserEntity.builder()

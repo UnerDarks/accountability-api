@@ -1,4 +1,4 @@
-package com.domanitech.accountability.infrastructure.messaging.consumer;
+﻿package com.domanitech.accountability.infrastructure.messaging.consumer;
 
 import com.domanitech.accountability.infrastructure.messaging.config.AttachmentsProcessorsConfig;
 import com.domanitech.accountability.infrastructure.messaging.config.RabbitMQConfig;
@@ -89,7 +89,7 @@ public class AccountabilityDocumentConsumer {
         }
     }
 
-    // ── OCR processing ────────────────────────────────────────────────────────
+    // OCR processing
 
     private void processOcr(AccountabilityDocumentUploadedEvent event,
                              AccountabilityDocumentEntity document,
@@ -106,7 +106,7 @@ public class AccountabilityDocumentConsumer {
                 projectId, location, processorId, file, event.contentType()
         );
 
-        // ── Extrai campos via OCR ────────────────────────────────────────────
+        // Extrai campos via OCR
         AccountabilityDocumentOcrDetailsEntity ocrDetails = switch (event.documentType()) {
             case NOTA_FISCAL -> {
                 InvoiceExtractionResult r = documentParserService.parserInvoice(parsed);
@@ -137,7 +137,7 @@ public class AccountabilityDocumentConsumer {
         // Persiste OCR antes do matching para garantir que o ID está disponível
         AccountabilityDocumentOcrDetailsEntity savedOcr = ocrRepository.save(ocrDetails);
 
-        // ── Matching contra o relatório (NOTA_FISCAL e RECEIPT participam) ───
+        // Matching contra o relatório (NOTA_FISCAL e RECEIPT participam)
         UUID accountabilityId = document.getFolder().getAccountability().getId();
         Optional<UUID> matchedLineId = documentMatchingService.matchDocument(
                 accountabilityId, event.documentType(), savedOcr);

@@ -1,4 +1,4 @@
-package com.domanitech.accountability.modules.identity.user.service;
+﻿package com.domanitech.accountability.modules.identity.user.service;
 
 import com.domanitech.accountability.modules.audit.enums.AuditAction;
 import com.domanitech.accountability.modules.audit.service.AuditService;
@@ -40,7 +40,7 @@ public class UserService {
     private final PasswordEncoder    encoder;
     private final AuditService       auditService;
 
-    // ─── Queries ──────────────────────────────────────────────────────────────
+    // Queries
 
     /**
      * Busca um usuário pelo seu endereço de e-mail.
@@ -89,7 +89,7 @@ public class UserService {
                 .collect(Collectors.toList());
     }
 
-    // ─── Commands ─────────────────────────────────────────────────────────────
+    // Commands
 
     /**
      * Cria um novo usuário, codifica sua senha, atribui automaticamente a role padrão {@code USER}
@@ -204,7 +204,7 @@ public class UserService {
         repository.delete(existing);
     }
 
-    // ─── Private helpers ──────────────────────────────────────────────────────
+    // Private helpers
 
     private UserEntity findEntity(UUID id) {
         return repository.findById(id)

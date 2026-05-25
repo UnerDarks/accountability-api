@@ -1,4 +1,4 @@
-package com.domanitech.accountability.modules.accountabilities.core.service;
+﻿package com.domanitech.accountability.modules.accountabilities.core.service;
 
 import com.domanitech.accountability.infrastructure.messaging.event.AccountabilityReportUploadedEvent;
 import com.domanitech.accountability.infrastructure.storage.service.StorageService;
@@ -44,7 +44,7 @@ public class AccountabilityService {
     private final ApplicationEventPublisher eventPublisher;
     private final AccountabilityHistoricService historicService;
 
-    // ── CRUD ──────────────────────────────────────────────────────────────────
+    // CRUD
 
     /**
      * Cria uma nova prestação de contas para o usuário autenticado.
@@ -186,7 +186,7 @@ public class AccountabilityService {
         );
     }
 
-    // ── Report ────────────────────────────────────────────────────────────────
+    // Report
 
     /**
      * Realiza o upload do arquivo de relatório (planilha Excel) vinculado a uma accountability.
@@ -230,7 +230,7 @@ public class AccountabilityService {
         return AccountabilityMapper.toResponse(saved);
     }
 
-    // ── Submit ────────────────────────────────────────────────────────────────
+    // Submit
 
     /**
      * Envia a accountability para análise, alterando seu status para SUBMITTED.
@@ -265,7 +265,7 @@ public class AccountabilityService {
         );
     }
 
-    // ── Helpers ───────────────────────────────────────────────────────────────
+    // Helpers
 
     private String getExtension(String fileName) {
         if (fileName == null || !fileName.contains(".")) return "";

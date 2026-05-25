@@ -1,4 +1,4 @@
-package com.domanitech.accountability.modules.accountabilities.organize.service;
+﻿package com.domanitech.accountability.modules.accountabilities.organize.service;
 
 import com.domanitech.accountability.modules.accountabilities.core.entity.AccountabilityEntity;
 import com.domanitech.accountability.modules.accountabilities.core.repository.AccountabilityRepository;
@@ -43,7 +43,7 @@ public class AutoOrganizeService {
     private final AccountabilityDocumentRepository documentRepository;
     private final AccountabilityRepository accountabilityRepository;
 
-    // ── Public entry-point ────────────────────────────────────────────────────
+    // Public entry-point
 
     /**
      * Executa a organização automática dos documentos de uma accountability conforme a estratégia informada.
@@ -71,7 +71,7 @@ public class AutoOrganizeService {
         };
     }
 
-    // ── Estratégia: por tipo de documento ─────────────────────────────────────
+    // Estratégia: por tipo de documento
 
     private AutoOrganizeResponse organizeByType(AccountabilityEntity accountability) {
         UUID id = accountability.getId();
@@ -120,7 +120,7 @@ public class AutoOrganizeService {
         return new AutoOrganizeResponse(OrganizeStrategy.BY_TYPE, foldersCreated, moved, folders);
     }
 
-    // ── Estratégia: por período (mês de criação do documento) ─────────────────
+    // Estratégia: por período (mês de criação do documento)
 
     private AutoOrganizeResponse organizeByDate(AccountabilityEntity accountability) {
         UUID id = accountability.getId();
@@ -172,7 +172,7 @@ public class AutoOrganizeService {
         return new AutoOrganizeResponse(OrganizeStrategy.BY_DATE, foldersCreated, moved, usedFolders);
     }
 
-    // ── Estratégia: por fornecedor / emissor ─────────────────
+    // Estratégia: por fornecedor / emissor
     private AutoOrganizeResponse organizeBySupplier(AccountabilityEntity accountability) {
         UUID id = accountability.getId();
 
@@ -235,7 +235,7 @@ public class AutoOrganizeService {
     }
 
 
-    // ── Helpers ───────────────────────────────────────────────────────────────
+    // Helpers
 
     private List<AccountabilityDocumentEntity> loadAllDocs(UUID accountabilityId) {
         List<UUID> folderIds = folderRepository.findByAccountabilityId(accountabilityId)

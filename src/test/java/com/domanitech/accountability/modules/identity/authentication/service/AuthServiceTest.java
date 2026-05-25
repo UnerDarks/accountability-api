@@ -1,4 +1,4 @@
-package com.domanitech.accountability.modules.identity.authentication.service;
+﻿package com.domanitech.accountability.modules.identity.authentication.service;
 
 import com.domanitech.accountability.modules.identity.authentication.request.LoginRequest;
 import com.domanitech.accountability.modules.identity.authentication.request.RefreshTokenRequest;
@@ -50,7 +50,7 @@ class AuthServiceTest {
     private static final String ACCESS_TOKEN = "access.token.mock";
     private static final String REFRESH_TOKEN = "refresh.token.mock";
 
-    // ── authenticateUser ──────────────────────────────────────────────────────
+    // authenticateUser
 
     @Test
     void authenticateUser_withValidCredentials_returnsTokens() {
@@ -96,7 +96,7 @@ class AuthServiceTest {
                 .isInstanceOf(NotFoundException.class);
     }
 
-    // ── setupPassword ─────────────────────────────────────────────────────────
+    // setupPassword
 
     @Test
     void setupPassword_withValidToken_setsPasswordAndReturnsTokens() {
@@ -152,7 +152,7 @@ class AuthServiceTest {
                 .hasMessageContaining("expirou");
     }
 
-    // ── refreshToken ──────────────────────────────────────────────────────────
+    // refreshToken
 
     @Test
     void refreshToken_withValidToken_returnsNewAccessToken() {
@@ -184,7 +184,7 @@ class AuthServiceTest {
                 .isInstanceOf(UnauthorizedException.class);
     }
 
-    // ── logout ────────────────────────────────────────────────────────────────
+    // logout
 
     @Test
     void logout_blacklistsBothRefreshAndAccessTokens() {
@@ -235,7 +235,7 @@ class AuthServiceTest {
         verify(blacklistService, times(1)).blacklist(anyString(), any());
     }
 
-    // ── helpers ───────────────────────────────────────────────────────────────
+    // helpers
 
     private UserDetails userDetailsFor(String email) {
         return User.withUsername(email).password("pass").authorities(List.of()).build();

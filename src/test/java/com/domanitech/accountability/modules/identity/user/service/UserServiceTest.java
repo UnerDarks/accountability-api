@@ -1,4 +1,4 @@
-package com.domanitech.accountability.modules.identity.user.service;
+﻿package com.domanitech.accountability.modules.identity.user.service;
 
 import com.domanitech.accountability.modules.audit.enums.AuditAction;
 import com.domanitech.accountability.modules.audit.service.AuditService;
@@ -46,7 +46,7 @@ class UserServiceTest {
 
     private static final String EMAIL = "user@test.com";
 
-    // ── createUser ────────────────────────────────────────────────────────────
+    // createUser
 
     @Test
     void createUser_whenEmailIsUnique_savesAndReturnsResponse() {
@@ -96,7 +96,7 @@ class UserServiceTest {
         verify(userRoleRepository).save(any(UserRoleEntity.class));
     }
 
-    // ── findByEmail ───────────────────────────────────────────────────────────
+    // findByEmail
 
     @Test
     void findByEmail_whenFound_returnsResponse() {
@@ -116,7 +116,7 @@ class UserServiceTest {
                 .isInstanceOf(NotFoundException.class);
     }
 
-    // ── findById ──────────────────────────────────────────────────────────────
+    // findById
 
     @Test
     void findById_whenFound_returnsResponse() {
@@ -140,7 +140,7 @@ class UserServiceTest {
                 .isInstanceOf(NotFoundException.class);
     }
 
-    // ── findAll ───────────────────────────────────────────────────────────────
+    // findAll
 
     @Test
     void findAll_returnsMappedUsers() {
@@ -165,7 +165,7 @@ class UserServiceTest {
                 .containsExactlyInAnyOrder("Alice", "Bob");
     }
 
-    // ── updateUser ────────────────────────────────────────────────────────────
+    // updateUser
 
     @Test
     void updateUser_whenEmailUnchanged_updatesAndReturns() {
@@ -196,7 +196,7 @@ class UserServiceTest {
                 .isInstanceOf(ConflictException.class);
     }
 
-    // ── updateProfile ─────────────────────────────────────────────────────────
+    // updateProfile
 
     @Test
     void updateProfile_updatesUsernameAndPhone() {
@@ -212,7 +212,7 @@ class UserServiceTest {
         assertThat(user.getPhone()).isEqualTo("+5511999999999");
     }
 
-    // ── changePassword ────────────────────────────────────────────────────────
+    // changePassword
 
     @Test
     void changePassword_withCorrectCurrentPassword_encodesAndSaves() {
@@ -252,7 +252,7 @@ class UserServiceTest {
                 .isInstanceOf(NotFoundException.class);
     }
 
-    // ── deleteUser ────────────────────────────────────────────────────────────
+    // deleteUser
 
     @Test
     void deleteUser_whenFound_deletesAndLogs() {
@@ -277,7 +277,7 @@ class UserServiceTest {
                 .isInstanceOf(NotFoundException.class);
     }
 
-    // ── helpers ───────────────────────────────────────────────────────────────
+    // helpers
 
     private UserEntity userEntity(String email) {
         UserEntity e = UserEntity.builder()

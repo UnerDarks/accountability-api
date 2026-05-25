@@ -1,4 +1,4 @@
-package com.domanitech.accountability.modules.accountabilities.settings.entity;
+﻿package com.domanitech.accountability.modules.accountabilities.settings.entity;
 
 import com.domanitech.accountability.modules.accountabilities.core.entity.AccountabilityEntity;
 import com.domanitech.accountability.shared.base.AbstractBaseEntity;
@@ -18,7 +18,7 @@ public class AccountabilitySettingsEntity extends AbstractBaseEntity {
     @JoinColumn(name = "accountability_id", nullable = false, unique = true)
     private AccountabilityEntity accountability;
 
-    // ─── Document settings ────────────────────────────────────────────────────
+    // Document settings
     @Builder.Default
     @Column(nullable = false)
     private boolean requireDocument = false;
@@ -35,7 +35,7 @@ public class AccountabilitySettingsEntity extends AbstractBaseEntity {
     @Column(nullable = false, length = 50)
     private String organizeBy = "date";
 
-    // ─── Validation settings ──────────────────────────────────────────────────
+    // Validation settings
     @Builder.Default
     @Column(nullable = false, length = 20)
     private String validationMode = "off";
@@ -64,7 +64,7 @@ public class AccountabilitySettingsEntity extends AbstractBaseEntity {
     @Column(nullable = false)
     private boolean requireAllFields = false;
 
-    // ─── Notification settings ────────────────────────────────────────────────
+    // Notification settings
     @Builder.Default
     @Column(nullable = false)
     private boolean notifyOnSubmit = false;

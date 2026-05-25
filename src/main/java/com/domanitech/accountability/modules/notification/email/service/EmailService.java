@@ -1,4 +1,4 @@
-package com.domanitech.accountability.modules.notification.email.service;
+﻿package com.domanitech.accountability.modules.notification.email.service;
 
 import com.domanitech.accountability.infrastructure.messaging.event.AccessRequestApprovedEvent;
 import com.domanitech.accountability.infrastructure.messaging.event.AccessRequestCreatedEvent;
@@ -29,7 +29,7 @@ public class EmailService {
     @Value("${app.frontend.url:http://localhost:3000}")
     private String frontendUrl;
 
-    // ─── Access request events ────────────────────────────────────────────────
+    // Access request events
 
     /**
      * Envia e-mail de confirmação ao solicitante informando que sua solicitação de acesso foi recebida.
@@ -102,7 +102,7 @@ public class EmailService {
         );
     }
 
-    // ─── Accountability events ────────────────────────────────────────────────
+    // Accountability events
 
     /**
      * Envia e-mail notificando o usuário que sua prestação de contas foi aprovada.
@@ -191,7 +191,7 @@ public class EmailService {
         );
     }
 
-    // ─── Support ticket ───────────────────────────────────────────────────────
+    // Support ticket
 
     /**
      * Envia e-mail notificando o usuário que há uma nova resposta no seu chamado de suporte.
@@ -216,7 +216,7 @@ public class EmailService {
         );
     }
 
-    // ─── HTML builder ─────────────────────────────────────────────────────────
+    // HTML builder
 
     private String buildHtml(String headerTitle, String preheader,
                               String greeting, String bodyHtml,
@@ -270,7 +270,7 @@ public class EmailService {
             "</table></td></tr></table></body></html>";
     }
 
-    // ─── Send helper ──────────────────────────────────────────────────────────
+    // Send helper
 
     private void sendHtml(String to, String subject, String html) {
         try {

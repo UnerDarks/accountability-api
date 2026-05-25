@@ -1,4 +1,4 @@
-package com.domanitech.accountability.modules.accountabilities.documents.file.service;
+﻿package com.domanitech.accountability.modules.accountabilities.documents.file.service;
 
 import com.domanitech.accountability.infrastructure.messaging.event.AccountabilityDocumentUploadedEvent;
 import com.domanitech.accountability.infrastructure.storage.service.StorageService;
@@ -238,7 +238,7 @@ public class AccountabilityDocumentService {
         }
     }
 
-    // ── Helpers ───────────────────────────────────────────────────────────────
+    // Helpers
 
     private String getExtension(String fileName) {
         if (fileName == null || !fileName.contains(".")) return "";

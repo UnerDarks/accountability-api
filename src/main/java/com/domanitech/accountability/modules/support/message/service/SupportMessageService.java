@@ -1,4 +1,4 @@
-package com.domanitech.accountability.modules.support.message.service;
+﻿package com.domanitech.accountability.modules.support.message.service;
 
 import com.domanitech.accountability.modules.identity.user.entity.UserEntity;
 import com.domanitech.accountability.modules.identity.user.repository.UserRepository;
@@ -186,7 +186,7 @@ public class SupportMessageService {
         log.info("Ticket {} encerrado pelo usuário {}", ticket.getProtocol(), userEmail);
     }
 
-    // ── internal ──────────────────────────────────────────────────────────
+    // internal
 
     public void postSystemMessage(SupportTicketEntity ticket, String content) {
         SupportMessageEntity msg = SupportMessageEntity.builder()

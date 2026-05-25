@@ -1,4 +1,4 @@
-package com.domanitech.accountability.modules.ocr.service;
+﻿package com.domanitech.accountability.modules.ocr.service;
 
 import com.domanitech.accountability.modules.ocr.data.InvoiceExtractionResult;
 import com.domanitech.accountability.modules.ocr.data.ReceiptExtractionResult;
@@ -39,7 +39,7 @@ public class DocumentParserService {
 
         Map<String, String> fields = extractFields(document);
 
-        // ── Invoice ID ────────────────────────────────────────────────────────
+        // Invoice ID
         // Document AI às vezes não extrai o número da nota como campo estruturado
         // → fallback para extração via regex no texto bruto
         String invoiceId = firstNonNull(fields, "invoice_id", "document_id", "invoice_number");
@@ -47,10 +47,10 @@ public class DocumentParserService {
             invoiceId = extractInvoiceIdFromText(document);
         }
 
-        // ── Data ──────────────────────────────────────────────────────────────
+        // Data
         String rawDate = firstNonNull(fields, "invoice_date", "document_date");
 
-        // ── Total amount ──────────────────────────────────────────────────────
+        // Total amount
         // Para NFS-e brasileira o Document AI retorna o valor bruto no campo "vat"
         // (tratado como imposto pelo modelo genérico), não em "total_amount".
         BigDecimal total = parseMoney(firstNonNull(fields, "total_amount", "gross_amount", "subtotal"));
@@ -63,7 +63,7 @@ public class DocumentParserService {
             total = extractLargestVatAsTotal(document);
         }
 
-        // ── Net amount ────────────────────────────────────────────────────────
+        // Net amount
         BigDecimal net = parseMoney(firstNonNull(fields, "net_amount", "amount_due", "total_net_amount"));
         if (net == null) {
             net = extractNetFromText(document);
@@ -140,7 +140,7 @@ public class DocumentParserService {
         );
     }
 
-    // ── field extraction ──────────────────────────────────────────────────────
+    // field extraction
 
     /**
      * Extrai todos os campos do documento retornado pelo Document AI.
@@ -209,7 +209,7 @@ public class DocumentParserService {
         return (mention != null && !mention.isBlank()) ? mention : null;
     }
 
-    // ── helpers ────────────────────────────────────────────────────────────────
+    // helpers
 
     /**
      * Retorna o primeiro valor não-nulo e não-em-branco encontrado entre as chaves informadas.
@@ -459,7 +459,7 @@ public class DocumentParserService {
         return null;
     }
 
-    // ── parsers ────────────────────────────────────────────────────────────────
+    // parsers
 
     /**
      * Converte uma string monetária nos formatos brasileiro ({@code 1.234,56}) ou americano

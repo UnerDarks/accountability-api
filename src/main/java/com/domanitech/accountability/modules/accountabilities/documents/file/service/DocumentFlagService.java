@@ -1,4 +1,4 @@
-package com.domanitech.accountability.modules.accountabilities.documents.file.service;
+﻿package com.domanitech.accountability.modules.accountabilities.documents.file.service;
 
 import com.domanitech.accountability.modules.accountabilities.documents.file.entity.AccountabilityDocumentEntity;
 import com.domanitech.accountability.modules.accountabilities.documents.file.entity.DocumentFlagEntity;
@@ -34,7 +34,7 @@ public class DocumentFlagService {
     private final AccountabilityDocumentRepository documentRepository;
     private final UserRepository userRepository;
 
-    // ── Listar flags de um documento ──────────────────────────────────────────
+    // Listar flags de um documento
 
     /**
      * Retorna todas as flags de um documento em ordem cronológica crescente.
@@ -49,7 +49,7 @@ public class DocumentFlagService {
                 .toList();
     }
 
-    // ── Adicionar flag (sempre source=USER, status=OPEN) ──────────────────────
+    // Adicionar flag (sempre source=USER, status=OPEN)
 
     /**
      * Adiciona uma flag de sinalização a um documento. A flag é sempre criada com
@@ -83,7 +83,7 @@ public class DocumentFlagService {
         return toResponse(flagRepository.save(flag));
     }
 
-    // ── Resolver flag ─────────────────────────────────────────────────────────
+    // Resolver flag
 
     /**
      * Resolve uma flag existente, registrando o usuário responsável, o timestamp e a resolução informada.
@@ -111,7 +111,7 @@ public class DocumentFlagService {
         return toResponse(flagRepository.save(flag));
     }
 
-    // ── Ignorar flag ──────────────────────────────────────────────────────────
+    // Ignorar flag
 
     /**
      * Marca uma flag como ignorada, sem fornecer uma resolução formal.
@@ -136,7 +136,7 @@ public class DocumentFlagService {
         return toResponse(flagRepository.save(flag));
     }
 
-    // ── Remover flag ──────────────────────────────────────────────────────────
+    // Remover flag
 
     /**
      * Remove permanentemente uma flag de um documento.
@@ -151,7 +151,7 @@ public class DocumentFlagService {
         flagRepository.delete(flag);
     }
 
-    // ── Helpers ───────────────────────────────────────────────────────────────
+    // Helpers
 
     private DocumentFlagEntity getAndValidate(UUID documentId, UUID flagId) {
         DocumentFlagEntity flag = flagRepository.findById(flagId)

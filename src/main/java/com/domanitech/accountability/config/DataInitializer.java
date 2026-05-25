@@ -1,4 +1,4 @@
-package com.domanitech.accountability.config;
+﻿package com.domanitech.accountability.config;
 
 import com.domanitech.accountability.modules.identity.permission.entity.PermissionEntity;
 import com.domanitech.accountability.modules.identity.permission.repository.PermissionRepository;
@@ -30,7 +30,7 @@ public class DataInitializer implements CommandLineRunner {
     private final RoleRepository         roleRepo;
     private final RolePermissionRepository rolePermissionRepo;
 
-    // ── All system permissions ────────────────────────────────────────────────
+    // All system permissions
     private static final List<String[]> ALL_PERMISSIONS = List.of(
         // AUTH
         new String[]{"AUTH", "SESSION",        "LOGOUT"},

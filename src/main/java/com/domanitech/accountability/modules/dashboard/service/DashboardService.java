@@ -1,4 +1,4 @@
-package com.domanitech.accountability.modules.dashboard.service;
+﻿package com.domanitech.accountability.modules.dashboard.service;
 
 import com.domanitech.accountability.modules.accountabilities.core.entity.AccountabilityEntity;
 import com.domanitech.accountability.modules.accountabilities.core.enums.AccountabilityStatus;
@@ -51,12 +51,12 @@ public class DashboardService {
         List<AccountabilityEntity> all =
                 accountabilityRepository.findByUser_IdAndDeletedAtIsNull(user.getId());
 
-        // ── Status counts ─────────────────────────────────────────────────────
+        // Status counts
         Map<AccountabilityStatus, Long> byStatus = all.stream()
                 .collect(Collectors.groupingBy(AccountabilityEntity::getStatus,
                         Collectors.counting()));
 
-        // ── Amounts ───────────────────────────────────────────────────────────
+        // Amounts
         BigDecimal totalAmount = all.stream()
                 .map(a -> a.getTotalAmount() != null ? a.getTotalAmount() : BigDecimal.ZERO)
                 .reduce(BigDecimal.ZERO, BigDecimal::add);
@@ -66,7 +66,7 @@ public class DashboardService {
                 .map(a -> a.getTotalAmount() != null ? a.getTotalAmount() : BigDecimal.ZERO)
                 .reduce(BigDecimal.ZERO, BigDecimal::add);
 
-        // ── Monthly totals — last 12 months ───────────────────────────────────
+        // Monthly totals — last 12 months
         YearMonth now = YearMonth.now();
 
         Map<YearMonth, BigDecimal> totalByMonth = all.stream()
@@ -102,7 +102,7 @@ public class DashboardService {
                         .build())
                 .toList();
 
-        // ── Recent entries ────────────────────────────────────────────────────
+        // Recent entries
         List<RecentAccountabilityItem> recent = all.stream()
                 .sorted(Comparator.comparing(AccountabilityEntity::getUpdatedAt,
                         Comparator.nullsLast(Comparator.reverseOrder())))
@@ -118,7 +118,7 @@ public class DashboardService {
                         .build())
                 .toList();
 
-        // ── Build response ────────────────────────────────────────────────────
+        // Build response
         return DashboardResponse.builder()
                 .username(user.getUsername())
                 .totalAccountabilities(all.size())

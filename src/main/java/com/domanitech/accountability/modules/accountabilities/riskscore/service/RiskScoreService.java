@@ -1,4 +1,4 @@
-package com.domanitech.accountability.modules.accountabilities.riskscore.service;
+﻿package com.domanitech.accountability.modules.accountabilities.riskscore.service;
 
 import com.domanitech.accountability.modules.accountabilities.details.entity.AccountabilityReportDetailsEntity;
 import com.domanitech.accountability.modules.accountabilities.details.repository.AccountabilityReportDetailsRepository;
@@ -118,7 +118,7 @@ public class RiskScoreService {
         );
     }
 
-    // ── Componente 1: Cobertura OCR (25 pts) ─────────────────────────────────
+    // Componente 1: Cobertura OCR (25 pts)
 
     private ScoreComponent calcOcrCoverage(List<AccountabilityDocumentEntity> docs) {
         long total  = docs.size();
@@ -151,7 +151,7 @@ public class RiskScoreService {
         return new ScoreComponent("Cobertura OCR", pts, MAX_OCR_COVERAGE, detail);
     }
 
-    // ── Componente 2: Severidade de Flags (25 pts) ───────────────────────────
+    // Componente 2: Severidade de Flags (25 pts)
 
     private ScoreComponent calcFlagSeverity(List<DocumentFlagEntity> openFlags) {
         if (openFlags.isEmpty()) {
@@ -187,7 +187,7 @@ public class RiskScoreService {
                 total, total > 1 ? "s" : "");
     }
 
-    // ── Componente 3: Divergência Financeira (25 pts) ────────────────────────
+    // Componente 3: Divergência Financeira (25 pts)
 
     private ScoreComponent calcFinancialDivergence(
             List<AccountabilityDocumentEntity> docs,
@@ -237,7 +237,7 @@ public class RiskScoreService {
         return new ScoreComponent("Divergência Financeira", clamp(pts, 0, MAX_FINANCIAL_DIV), MAX_FINANCIAL_DIV, detail);
     }
 
-    // ── Componente 4: Cobertura Documental (15 pts) ──────────────────────────
+    // Componente 4: Cobertura Documental (15 pts)
 
     /**
      * Verifica que percentual das linhas do relatório (que têm número de documento)
@@ -276,7 +276,7 @@ public class RiskScoreService {
         return new ScoreComponent("Cobertura Documental", clamp(pts, 0, MAX_DOC_COVERAGE), MAX_DOC_COVERAGE, detail);
     }
 
-    // ── Componente 5: Vínculo NF ↔ Comprovante (10 pts) ─────────────────────
+    // Componente 5: Vínculo NF ↔ Comprovante (10 pts)
 
     private ScoreComponent calcNfReceiptMatch(ReconciliationResponse reconciliation) {
         int totalNfs = reconciliation.totalNfs();
@@ -311,7 +311,7 @@ public class RiskScoreService {
         return new ScoreComponent("Vínculo NF ↔ Comprovante", clamp(pts, 0, MAX_NF_RECEIPT), MAX_NF_RECEIPT, detail);
     }
 
-    // ── Helpers ───────────────────────────────────────────────────────────────
+    // Helpers
 
     private int clamp(int value) {
         return Math.max(0, Math.min(100, value));
