@@ -57,8 +57,6 @@ public class RiskScoreService {
     private final AccountabilityFolderRepository     folderRepository;
     private final ReconciliationService              reconciliationService;
 
-    // ─────────────────────────────────────────────────────────────────────────
-
     /**
      * Calcula o score de risco de uma accountability somando os cinco componentes ponderados.
      * O resultado é cacheado para evitar reprocessamento enquanto os dados não mudam.

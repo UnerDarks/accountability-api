@@ -50,8 +50,6 @@ public class ReconciliationService {
     private final AccountabilityDocumentOcrRepository ocrRepository;
     private final AccountabilityFolderRepository folderRepository;
 
-    // ─────────────────────────────────────────────────────────────────────────
-
     /**
      * Executa a conciliação entre notas fiscais e comprovantes de uma accountability.
      * O resultado é armazenado em cache para evitar reprocessamento desnecessário.
