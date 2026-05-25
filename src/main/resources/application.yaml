@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: accountability-system
+  profiles:
+    active: dev

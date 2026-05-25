@@ -1,0 +1,52 @@
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+# ─── Credenciais e segredos ───────────────────────────────────────────────────
+.env
+*.env
+.env.*
+!.env.example
+
+# GCP service account key — NUNCA commitar
+**/gcp/service-account.json
+service-account.json
+
+# ─── Ferramentas de IA ────────────────────────────────────────────────────────
+.claude/
+.codex/
+.jules/
+
+# ─── SO / Editor ─────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
